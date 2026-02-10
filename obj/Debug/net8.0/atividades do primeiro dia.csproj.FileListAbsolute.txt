@@ -1,0 +1,14 @@
+C:\Users\452309624\Documents\atividades do primeiro dia\bin\Debug\net8.0\atividades do primeiro dia.exe
+C:\Users\452309624\Documents\atividades do primeiro dia\bin\Debug\net8.0\atividades do primeiro dia.deps.json
+C:\Users\452309624\Documents\atividades do primeiro dia\bin\Debug\net8.0\atividades do primeiro dia.runtimeconfig.json
+C:\Users\452309624\Documents\atividades do primeiro dia\bin\Debug\net8.0\atividades do primeiro dia.dll
+C:\Users\452309624\Documents\atividades do primeiro dia\bin\Debug\net8.0\atividades do primeiro dia.pdb
+C:\Users\452309624\Documents\atividades do primeiro dia\obj\Debug\net8.0\atividades do primeiro dia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452309624\Documents\atividades do primeiro dia\obj\Debug\net8.0\atividades do primeiro dia.AssemblyInfoInputs.cache
+C:\Users\452309624\Documents\atividades do primeiro dia\obj\Debug\net8.0\atividades do primeiro dia.AssemblyInfo.cs
+C:\Users\452309624\Documents\atividades do primeiro dia\obj\Debug\net8.0\atividades do primeiro dia.csproj.CoreCompileInputs.cache
+C:\Users\452309624\Documents\atividades do primeiro dia\obj\Debug\net8.0\atividades do primeiro dia.dll
+C:\Users\452309624\Documents\atividades do primeiro dia\obj\Debug\net8.0\refint\atividades do primeiro dia.dll
+C:\Users\452309624\Documents\atividades do primeiro dia\obj\Debug\net8.0\atividades do primeiro dia.pdb
+C:\Users\452309624\Documents\atividades do primeiro dia\obj\Debug\net8.0\atividades do primeiro dia.genruntimeconfig.cache
+C:\Users\452309624\Documents\atividades do primeiro dia\obj\Debug\net8.0\ref\atividades do primeiro dia.dll
